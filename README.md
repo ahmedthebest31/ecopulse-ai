@@ -8,8 +8,8 @@ A submission to the **National Smart Green Projects Initiative (SGG)** —
 المبادرة الوطنية للمشروعات الخضراء الذكية
 Fourth Cycle 2026 · Category 3: Small Local Projects (Individuals / Innovators) · Cairo, Egypt
 
-[![CI](https://github.com/ahmedthebest31/ecopulse-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/ahmedthebest31/ecopulse-ai/actions/workflows/ci.yml)
-![License](https://img.shields.io/badge/license-Proprietary--Evaluation--Only-red)
+[![build: passing](https://github.com/ahmedthebest31/ecopulse-ai/actions/workflows/ci.yml/badge.svg)](https://github.com/ahmedthebest31/ecopulse-ai/actions/workflows/ci.yml)
+![license: Proprietary-Evaluation-Only](https://img.shields.io/badge/license-Proprietary--Evaluation--Only-red)
 
 </div>
 
